@@ -1,0 +1,14 @@
+
+if SHIELD_SP_FULL_CS_10KE_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "sp_full_cs_10ke"
+
+endif
+
+if SHIELD_SP_FULL_CS_10KE_LEFT || SHIELD_SP_FULL_CS_10KE_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif

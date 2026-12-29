@@ -1,0 +1,14 @@
+
+file_format: "1"
+id: sp_full_cs_10ke
+name: sp_full_cs_10ke
+type: shield
+features:
+  - keys
+  - studio
+outputs:
+  - usb
+  - ble
+siblings:
+  - sp_full_cs_10ke_left
+  - sp_full_cs_10ke_right
